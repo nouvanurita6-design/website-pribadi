@@ -1,0 +1,120 @@
+/* ==================================================
+   RESET & GLOBAL
+================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ==================================================
+   BACKGROUND
+================================================== */
+body {
+    background: #d2b48c; /* coklat muda */
+    min-height: 100vh;
+}
+
+/* ==================================================
+   SECTION KONTAK
+================================================== */
+.contact {
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 55px 25px;
+    background: #c4a484;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(101, 67, 33, 0.35);
+}
+
+/* JUDUL */
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #3e2723;
+}
+
+/* DESKRIPSI */
+.contact-desc {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: #4e342e;
+}
+
+/* ==================================================
+   BOX KONTAK
+================================================== */
+.contact-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* CARD KONTAK */
+.contact-card {
+    background: #d2b48c;
+    padding: 35px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 15px 30px rgba(101, 67, 33, 0.3);
+    transition: 0.3s ease;
+}
+
+/* ICON */
+.contact-card img {
+    width: 65px;
+    margin-bottom: 15px;
+}
+
+/* JUDUL CARD */
+.contact-card h3 {
+    color: #3e2723;
+    margin-bottom: 8px;
+}
+
+/* TEXT */
+.contact-card p {
+    font-size: 14px;
+    color: #5d4037;
+}
+
+/* HOVER */
+.contact-card:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 22px 45px rgba(101, 67, 33, 0.45);
+}
+
+/* ==================================================
+   TOMBOL KEMBALI
+================================================== */
+.contact-back {
+    margin-top: 45px;
+}
+
+.back-home {
+    text-decoration: none;
+    padding: 14px 36px;
+    border-radius: 30px;
+    background: #8d6e63;
+    color: #f5e6d3;
+    font-weight: 500;
+    box-shadow: 0 10px 25px rgba(101, 67, 33, 0.35);
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    transform: translateY(-4px) scale(1.05);
+    background: #795548;
+}
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+@media (max-width: 600px) {
+    .contact {
+        padding: 40px 20px;
+    }
+}
